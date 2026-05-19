@@ -90,7 +90,7 @@ Contenu du fichier :
 
 ## Étape 5 — Créer le composant Map
 
-Créer un fichier `MapScreen.tsx` :
+Créer un fichier `App.tsx` :
 
 ```tsx
 import React, { useRef } from 'react';
@@ -103,7 +103,7 @@ MapLibreGL.setAccessToken(null);
 // Coordonnées centrées sur Madagascar [longitude, latitude]
 const MADAGASCAR_CENTER: [number, number] = [46.8691, -18.9249];
 
-export default function MapScreen() {
+export default function App() {
   const mapRef = useRef<MapLibreGL.MapView>(null);
   const cameraRef = useRef<MapLibreGL.Camera>(null);
 
