@@ -188,14 +188,4 @@ android/
 | `noCompress` | Obligatoire dans `build.gradle` |
 | Token | `setAccessToken(null)` — aucun token requis |
 
----
 
-## Notes iOS
-
-Sur iOS, le chemin des tuiles est différent :
-
-```json
-"tiles": ["mbtiles:///bundle/madagascar.mbtiles/{z}/{x}/{y}"]
-```
-
-Et le fichier doit être ajouté dans Xcode via **Build Phases → Copy Bundle Resources**.
